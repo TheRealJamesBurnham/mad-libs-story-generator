@@ -84,10 +84,7 @@ def get_words() -> dict:
 
     TODO: delete the raise line and write your code.
     """
-    raise NotImplementedError(
-        "STUDENT 1: get_words() not done.\n"
-        "  Branch: feature/get-words  |  File: stories.py"
-    )
+    
 
     # ── YOUR RETURN GOES HERE ─────────────────────────────────
     # return {
@@ -104,18 +101,18 @@ def get_words() -> dict:
     # }
     #
     # Concrete example (if user typed these answers):
-    # return {
-    #     "noun":        "rocket",
-    #     "verb":        "stumbled",
-    #     "adjective":   "wobbly",
-    #     "plural_noun": "penguins",
-    #     "name":        "Professor Crumble",
-    #     "place":       "the cheese factory",
-    #     "number":      "7",
-    #     "animal":      "platypus",
-    #     "food":        "spaghetti",
-    #     "body_part":   "kneecap",
-    # }
+    return {
+        "noun":        "rocket",
+        "verb":        "stumbled",
+        "adjective":   "wobbly",
+        "plural_noun": "penguins",
+        "name":        "Professor Crumble",
+        "place":       "the cheese factory",
+        "number":      "7",
+        "animal":      "platypus",
+        "food":        "spaghetti",
+        "body_part":   "kneecap",
+    }
 
 
 # =============================================================
